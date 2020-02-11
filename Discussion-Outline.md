@@ -45,6 +45,6 @@
    - Show production build (non-source-mapped and tree-shaken).
    - Show HTML plugin rendering (hashed url to clear cache)
    - Show CSS rendering dev vs production (production exports CSS file minified)
- - **Testing with Jest:**
+ - **Testing with Jest:**
    - show some React render tests (jsdom is baked in).
    - docker-compose setup
